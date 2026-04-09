@@ -1,1 +1,2 @@
-# codealpha_task
+skeleton of  social media
+
